@@ -1,11 +1,11 @@
 #  Recify – AI-Powered Recipe Sharing Platform
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-20232A?style=flat-square&logo=nodedotjs&logoColor=68A063" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-20232A?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/MongoDB-20232A?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Gemini_AI-20232A?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini AI"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=nodedotjs&logoColor=68A063" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-20232A?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/MongoDB-20232A?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Gemini_AI-20232A?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini AI"/>
 </p>
 
 **Recify** is a full-stack recipe management and sharing application built using the **MERN Stack**. It allows users to discover, create, manage, and share delicious recipes with a community of food lovers.
@@ -100,8 +100,8 @@ Recify uses a RESTful API architecture to handle authentication, recipe manageme
 | POST | `/api/auth/login` | Authenticate a user |
 | GET | `/api/recipes/getAll-recipes` | Retrieve all recipes |
 | GET | `/api/recipes/get-recipe/:id` | Retrieve a specific recipe |
-| POST | `/api/recipes//create-recipe` | Create a new recipe |
-| PATCH | `/api/recipes//update-recipe/:id` | Update an existing recipe |
+| POST | `/api/recipes/create-recipe` | Create a new recipe |
+| PATCH | `/api/recipes/update-recipe/:id` | Update an existing recipe |
 | DELETE | `/api/recipes/delete-recipe/:id` | Delete a recipe |
 | POST | `/api/generate-description` | Generate a recipe description using Gemini AI |
 
