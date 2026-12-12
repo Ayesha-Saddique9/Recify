@@ -1,5 +1,13 @@
 #  Recify – AI-Powered Recipe Sharing Platform
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI"/>
+</p>
+
 **Recify** is a full-stack recipe management and sharing application built using the **MERN Stack**. It allows users to discover, create, manage, and share delicious recipes with a community of food lovers.
 
 Recify also integrates **Google Gemini AI** to help users generate engaging recipe descriptions, making recipe creation easier and faster.
@@ -37,6 +45,7 @@ Recify also integrates **Google Gemini AI** to help users generate engaging reci
 - MongoDB
 - Mongoose
 - JWT Authentication
+- Multer
 - Cloudinary
 - Google Gemini AI API
 
@@ -51,27 +60,50 @@ Recify also integrates **Google Gemini AI** to help users generate engaging reci
 ## 📸 Screenshots
 
 ### 🏠 Home Page
+
 Explore popular recipes and browse different food categories.
 
 ![Recify Home Page](./screenshots/home.png)
 
 
 ### 🍲 All Recipes
+
 Discover recipes, search for specific dishes, and filter recipes by category.
 
 ![All Recipes](./screenshots/recipes.png)
 
 
 ### 📖 Recipe Details
+
 View complete recipe information, including ingredients and cooking instructions.
 
 ![Recipe Details](./screenshots/recipe-details.png)
 
 
 ### 🤖 AI Recipe Description Generator
+
 Create and share recipes, and use AI to generate engaging recipe descriptions.
 
 ![AI Recipe Description Generator](./screenshots/ai-recipe-des-generator.png)
+
+---
+
+## 🔗 API Endpoints
+
+Recify uses a RESTful API architecture to handle authentication, recipe management, and AI-powered functionality.
+
+**Example endpoint structure:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/auth/register` | Register a new user |
+| POST | `/api/auth/login` | Authenticate a user |
+| GET | `/api/recipes/getAll-recipes` | Retrieve all recipes |
+| GET | `/api/recipes/get-recipe/:id` | Retrieve a specific recipe |
+| POST | `/api/recipes//create-recipe` | Create a new recipe |
+| PATCH | `/api/recipes//update-recipe/:id` | Update an existing recipe |
+| DELETE | `/api/recipes/delete-recipe/:id` | Delete a recipe |
+| POST | `/api/generate-description` | Generate a recipe description using Gemini AI |
 
 ---
 
@@ -122,13 +154,11 @@ GEN_API_KEY=your_gemini_api_key
 
 ### 5️⃣ Start the Backend Server
 
-Run the backend using the development script configured in your Backend `package.json`:
-
 ```bash
 npm run dev
 ```
 
-If your backend uses a different script, use the corresponding command from your `package.json`.
+Use the development script configured in your Backend `package.json`. If it differs, use the appropriate command.
 
 ### 6️⃣ Frontend Setup
 
@@ -157,6 +187,7 @@ npm run dev
 ```
 
 🌐 Open the local URL displayed in your terminal to access Recify in your browser.
+
 
 ---
 
@@ -189,6 +220,8 @@ Recify/
 └── README.md
 ```
 
+---
+
 ## 🤖 AI Integration
 
 Recify integrates the **Google Gemini AI API** to simplify recipe creation.
@@ -201,11 +234,11 @@ The AI integration works through the backend, keeping the API key secure and pre
 
 ## 🔐 Security
 
-- 🔑 JWT-based authentication.
-- 🛡️ Protected routes for authorized actions.
-- 🔒 Environment variables for sensitive credentials.
-- 🔐 API keys are kept on the backend.
-- ☁️ Cloudinary credentials are configured through environment variables.
+- JWT-based authentication.
+- Protected routes for authorized actions.
+- Environment variables for sensitive credentials.
+- API keys are kept on the backend.
+- Cloudinary credentials are configured through environment variables.
 
 ---
 
