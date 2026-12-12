@@ -1,4 +1,4 @@
-# 🍽️ Recify – AI-Powered Recipe Sharing Platform
+#  Recify – AI-Powered Recipe Sharing Platform
 
 **Recify** is a full-stack recipe management and sharing application built using the **MERN Stack**. It allows users to discover, create, manage, and share delicious recipes with a community of food lovers.
 
@@ -55,15 +55,18 @@ Explore popular recipes and browse different food categories.
 
 ![Recify Home Page](./screenshots/home.png)
 
+
 ### 🍲 All Recipes
 Discover recipes, search for specific dishes, and filter recipes by category.
 
 ![All Recipes](./screenshots/recipes.png)
 
+
 ### 📖 Recipe Details
 View complete recipe information, including ingredients and cooking instructions.
 
 ![Recipe Details](./screenshots/recipe-details.png)
+
 
 ### 🤖 AI Recipe Description Generator
 Create and share recipes, and use AI to generate engaging recipe descriptions.
@@ -107,7 +110,6 @@ npm install
 Create a `.env` file inside the Backend directory and add your environment variables:
 
 ```env
-PORT=5000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
 CLOUD_NAME=your_cloudinary_cloud_name
