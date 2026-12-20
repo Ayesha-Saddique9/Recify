@@ -61,7 +61,7 @@ function NewRecipe() {
       category:Category,
       ingredients:Ingredients};
       console.log(aiData);
-    await axios.post('http://https://recify-backend-ivory.vercel.app/api/generate-description',aiData,{
+    await axios.post('https://recify-backend-ivory.vercel.app/api/generate-description',aiData,{
     headers:{
       Authorization:token
     }

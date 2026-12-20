@@ -24,7 +24,7 @@ function Home() {
   const token = localStorage.getItem('token');
 
   useEffect(() => {
-    axios.get('http://https://recify-backend-ivory.vercel.app/api/recipes/getAll-recipes', {
+    axios.get('https://recify-backend-ivory.vercel.app/api/recipes/getAll-recipes', {
       headers: {
         Authorization: token
       }

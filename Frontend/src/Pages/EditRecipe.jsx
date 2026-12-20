@@ -35,7 +35,7 @@ function EditRecipe() {
   },[id]);
 
   function updateData(data){
-    axios.patch(`http://https://recify-backend-ivory.vercel.app/api/recipes/update-recipe/${id}`,data,{
+    axios.patch(`https://recify-backend-ivory.vercel.app/api/recipes/update-recipe/${id}`,data,{
       headers:{
         Authorization:token
       }

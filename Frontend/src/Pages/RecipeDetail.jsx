@@ -32,7 +32,7 @@ function RecipeDetail() {
 
   // All Recipes Api
   function getAllRecipes(){
-    axios.get('http://https://recify-backend-ivory.vercel.app/api/recipes/getAll-recipes', {
+    axios.get('https://recify-backend-ivory.vercel.app/api/recipes/getAll-recipes', {
       headers: {
         Authorization: token
       }

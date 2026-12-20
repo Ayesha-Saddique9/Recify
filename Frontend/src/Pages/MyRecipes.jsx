@@ -33,7 +33,7 @@ function MyRecipes() {
   }, [])
 
   function deleteRecipe(id) {
-    axios.delete(`http://https://recify-backend-ivory.vercel.app/api/recipes/delete-recipe/${id}`, {
+    axios.delete(`https://recify-backend-ivory.vercel.app/api/recipes/delete-recipe/${id}`, {
       headers: {
         Authorization: token
       }

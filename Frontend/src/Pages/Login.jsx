@@ -25,7 +25,7 @@ function Login() {
   
     function handleForm(data,token){
      console.log(data);
-     axios.post('http://https://recify-backend-ivory.vercel.app/api/auth/login',data)
+     axios.post('https://recify-backend-ivory.vercel.app/api/auth/login',data)
      .then((res)=>{
       const token = res.data.token;
       const user = JSON.stringify(res.data.user);

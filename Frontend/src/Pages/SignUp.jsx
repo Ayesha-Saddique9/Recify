@@ -22,7 +22,7 @@ function SignUp() {
   const navigate = useNavigate();
   function handleForm(data){
    console.log(data);
-   axios.post('http://https://recify-backend-ivory.vercel.app/api/auth/register',data)
+   axios.post('https://recify-backend-ivory.vercel.app/api/auth/register',data)
    .then((res)=>{
     console.log(res.data);
     alert('user registered successfully!');
