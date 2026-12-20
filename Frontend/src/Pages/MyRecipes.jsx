@@ -15,7 +15,7 @@ function MyRecipes() {
   const [search, setSearch] = useState('');
   const token = localStorage.getItem('token');
   function getRecipes() {
-    axios.get('http://https://recify-backend-ivory.vercel.app/api/recipes/get-recipes', {
+    axios.get('https://recify-backend-ivory.vercel.app/api/recipes/get-recipes', {
       headers: {
         Authorization: token
       }
