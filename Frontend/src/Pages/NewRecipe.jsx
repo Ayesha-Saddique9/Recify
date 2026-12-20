@@ -33,7 +33,7 @@ function NewRecipe() {
   formData.append('ingredients', data.Ingredients);
   formData.append('steps', data.Steps);
 
-   axios.post('http://localhost:8080/api/recipes/create-recipe',formData,{
+   axios.post('http://https://recify-backend-ivory.vercel.app/api/recipes/create-recipe',formData,{
     headers:{
       Authorization:token
     }
@@ -61,7 +61,7 @@ function NewRecipe() {
       category:Category,
       ingredients:Ingredients};
       console.log(aiData);
-    await axios.post('http://localhost:8080/api/generate-description',aiData,{
+    await axios.post('http://https://recify-backend-ivory.vercel.app/api/generate-description',aiData,{
     headers:{
       Authorization:token
     }

@@ -15,7 +15,7 @@ function MyRecipes() {
   const [search, setSearch] = useState('');
   const token = localStorage.getItem('token');
   function getRecipes() {
-    axios.get('http://localhost:8080/api/recipes/get-recipes', {
+    axios.get('http://https://recify-backend-ivory.vercel.app/api/recipes/get-recipes', {
       headers: {
         Authorization: token
       }
@@ -33,7 +33,7 @@ function MyRecipes() {
   }, [])
 
   function deleteRecipe(id) {
-    axios.delete(`http://localhost:8080/api/recipes/delete-recipe/${id}`, {
+    axios.delete(`http://https://recify-backend-ivory.vercel.app/api/recipes/delete-recipe/${id}`, {
       headers: {
         Authorization: token
       }

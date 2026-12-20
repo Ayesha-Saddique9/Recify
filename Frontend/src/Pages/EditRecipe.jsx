@@ -10,7 +10,7 @@ function EditRecipe() {
   console.log(id);
   const token = localStorage.getItem('token');
   function getRecipeData(){
-    axios.get(`http://localhost:8080/api/recipes/get-recipe/${id}`,{
+    axios.get(`http://https://recify-backend-ivory.vercel.app/api/recipes/get-recipe/${id}`,{
       headers:{
         Authorization:token
       }
@@ -35,7 +35,7 @@ function EditRecipe() {
   },[id]);
 
   function updateData(data){
-    axios.patch(`http://localhost:8080/api/recipes/update-recipe/${id}`,data,{
+    axios.patch(`http://https://recify-backend-ivory.vercel.app/api/recipes/update-recipe/${id}`,data,{
       headers:{
         Authorization:token
       }
